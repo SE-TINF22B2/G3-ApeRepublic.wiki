@@ -15,6 +15,6 @@ Unsere Anwendung ermöglicht es Nutzern ein Depot zu simulieren, Aktien und ETFs
 
 # Technische Details
 Alle Aktien und ETF-Kurse werden von einer Stock-API bereitgestellt und dient gleichzeitig als Schnittstelle zur realen Welt.
-* Frontend
-* Backend
-* Database
+* Frontend Angular
+* Backend Deno
+* Database MySql
