@@ -29,8 +29,18 @@ Nutzer können sich sicher aus ihren Konten ausloggen, um die Privatsphäre und 
 
 # Optionale Funktionen
  ## Bei "Password vergessen" wird eine E-Mail verschickt
+Im Falle eines vergessenen Passworts bietet ApeRepublic die Möglichkeit, eine E-Mail zur Wiederherstellung des Passworts zu senden. Benutzer können ihre E-Mail-Adresse eingeben, und die Plattform wird eine automatisierte Nachricht mit Anweisungen zur Passwortwiederherstellung an die angegebene E-Mail-Adresse senden. Dies gewährleistet, dass Benutzer einfach und sicher wieder auf ihre Konten zugreifen können, falls sie ihr Passwort vergessen haben.
  ## ETF Trading
+Neben dem Handel mit einzelnen Aktien bietet ApeRepublic auch die Möglichkeit, Exchange Traded Funds (ETFs) zu handeln. ETFs sind Investmentfonds, die an Börsen wie Aktien gehandelt werden. Benutzer können ETFs in ihr Portfolio aufnehmen und von der Diversifizierung und den Anlagechancen profitieren, die ETFs bieten.
+
  ## Mehrere Portfolios
+Die Plattform ermöglicht es Benutzern, mehrere Portfolios zu erstellen und zu verwalten. Dies ist besonders nützlich, wenn Benutzer verschiedene Anlagestrategien oder -ziele verfolgen möchten. Jedes Portfolio kann individuell konfiguriert und gehandhabt werden, wodurch Nutzer eine breite Palette von Handelsaktivitäten organisieren können
+
  ## Watchlist erstellen
+ApeRepublic bietet die Möglichkeit, eine Watchlist zu erstellen, auf der Benutzer Aktien oder ETFs verfolgen können, ohne sie unmittelbar zu kaufen. Dies ermöglicht es den Nutzern, potenzielle Handelsmöglichkeiten zu überwachen und Trends zu beobachten, bevor sie Entscheidungen treffen.
+
  ## Persönliche Daten anschauen und ändern?
+Benutzer können ihre persönlichen Informationen und Kontoeinstellungen überprüfen und bei Bedarf aktualisieren. Dies beinhaltet die Möglichkeit, E-Mail-Adressen, Passwörter und andere persönliche Daten zu ändern, um sicherzustellen, dass die Konten korrekt und aktuell sind.
+
  ## Stop-Loss Order
+ApeRepublic unterstützt die Verwendung von Stop-Loss-Orders, um das Risikomanagement beim Handel zu verbessern. Benutzer können Stop-Loss-Orders für ihre gehaltenen Aktien oder ETF-Positionen festlegen, um automatisch Verkäufe auszulösen, wenn der Kurs unter einen vordefinierten Schwellenwert fällt. Dies dient dazu, Verluste zu begrenzen und die Portfolioprotektion zu gewährleisten.
