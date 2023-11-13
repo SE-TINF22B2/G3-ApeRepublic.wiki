@@ -14,9 +14,12 @@ Unsere Anwendung ermöglicht es Nutzern ein Depot zu simulieren, Aktien und ETFs
 * Trading Leaderboards
 
 # Technische Details
-Alle Aktien und ETF-Kurse werden von einer Stock-API bereitgestellt und dient gleichzeitig als Schnittstelle zur realen Welt.
-* Frontend Angular
-* Backend …
+
+ApeRepublic soll als Web-basierte Anwendung implementiert werden. Zur Hilfe soll das Web-Framework Angular genutzt werden. Dementsprechend wird mit der Sprache TypeScript programmiert. Die Backend-Seite wird durch Springboot (Java) und der Datenbank MySQL realisiert.
+Essentielle Informationen für die Anwendung wie Aktienkurse, Unternehmensinformationen, etc. werden per (beinahe Echtzeit) von einer Stock-API bereitgestellt.
+
+* Frontend: Angular (TypeScript)
+* Backend SpringBoot (Java)
 * Database MySql
 
 # Überblick V2
