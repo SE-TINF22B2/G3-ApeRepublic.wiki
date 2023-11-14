@@ -1,6 +1,6 @@
-Welcome to the G3-ApeRepublic wiki!
+🙌 Willkommen zu Ape Republic Wiki!
 
-This project was developed in the Software Engineering I lecture.
+Finde allgemeine Infos im [Big Picture](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Big-Picture) und Insides unter [Anforderungen](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Anforderungen)!
 
 
 
