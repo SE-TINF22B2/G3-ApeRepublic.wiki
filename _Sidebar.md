@@ -1,4 +1,4 @@
-## **🧭 <ins>Navigation</ins>**
+**🧭 <ins>Navigation</ins>**
 <hr>
 
 ## 💡 [Big Picture](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Big-Picture)
