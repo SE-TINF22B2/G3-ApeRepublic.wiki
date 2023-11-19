@@ -27,6 +27,7 @@ Unser Angular-Frontend ist modular aufgebaut und nutzt Angular-Komponenten, Modu
 - **Benachrichtigungsservice:** Zuständig für die Anzeige von Benachrichtigungen, Errors und Warnungen für den Benutzer.
 
 
+
 ## **TypeScript**
 
 Unsere Trading Simulator-Anwendung profitiert von der Verwendung von TypeScript als Programmiersprache für das Frontend. TypeScript erweitert JavaScript um statische Typisierung, was die Codequalität und -Sicherheit verbessert. Hier werfen wir einen Blick darauf, wie TypeScript in unserem Projekt eingesetzt wird.
@@ -73,6 +74,7 @@ class DataService {
   }
 }
 ```
+
 
 
 ## **SpringBoot**
@@ -126,6 +128,7 @@ public class TradeController {
     // Weitere Controller-Endpunkte für Handelsaktivitäten...
 }
 ```
+
 
 
 ## **MySQL**
