@@ -2,7 +2,7 @@
 
 # Technologien
 
-## Angular
+## **Angular**
 
 Unsere Trading Simulator-Anwendung setzt auf Angular, ein modernes Frontend-Framework, um eine benutzerfreundliche und dynamische Benutzeroberfläche zu bieten. In diesem Abschnitt erfahren Sie mehr über die Integration von Angular und die wichtigsten Funktionen, die für ein reibungsloses Benutzererlebnis sorgen.
 
@@ -27,7 +27,7 @@ Unser Angular-Frontend ist modular aufgebaut und nutzt Angular-Komponenten, Modu
 - **Benachrichtigungsservice:** Zuständig für die Anzeige von Benachrichtigungen, Errors und Warnungen für den Benutzer.
 
 
-## TypeScript
+## **TypeScript**
 
 Unsere Trading Simulator-Anwendung profitiert von der Verwendung von TypeScript als Programmiersprache für das Frontend. TypeScript erweitert JavaScript um statische Typisierung, was die Codequalität und -Sicherheit verbessert. Hier werfen wir einen Blick darauf, wie TypeScript in unserem Projekt eingesetzt wird.
 
@@ -75,7 +75,7 @@ class DataService {
 ```
 
 
-## SpringBoot
+## **SpringBoot**
 
 Spring Boot bildet das Rückgrat unseres Trading Simulator-Projekts, indem es eine effiziente und skalierbare Backend-Infrastruktur bereitstellt. Hier erfahren Sie mehr über die Architektur und Funktionalitäten von Spring Boot in unserem Projekt.
 
@@ -128,7 +128,7 @@ public class TradeController {
 ```
 
 
-## MySQL
+## **MySQL**
 
 MySQL dient als zuverlässige Datenbanklösung für unseren Trading Simulator. Erfahren Sie mehr über die Struktur und Verwendung von MySQL in unserem Projekt.
 
