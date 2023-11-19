@@ -1,6 +1,6 @@
 # Übersicht
 
-# Tech Stack
+# Technologien
 
 ## Angular
 
