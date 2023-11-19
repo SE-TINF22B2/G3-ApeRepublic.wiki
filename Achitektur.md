@@ -4,8 +4,167 @@
 
 ## Angular
 
+Unsere Trading Simulator-Anwendung setzt auf Angular, ein modernes Frontend-Framework, um eine benutzerfreundliche und dynamische Benutzeroberfläche zu bieten. In diesem Abschnitt erfahren Sie mehr über die Integration von Angular und die wichtigsten Funktionen, die für ein reibungsloses Benutzererlebnis sorgen.
+
+### Architekturüberblick
+
+Unser Angular-Frontend ist modular aufgebaut und nutzt Angular-Komponenten, Module und Services, um die verschiedenen Funktionen der Trading Simulator-Anwendung zu realisieren. Hier geben wir Ihnen einen Einblick in die Architektur und Struktur unseres Angular-Clients.
+
+#### Komponenten
+
+- Bsp 1
+- Bsp 2
+- Bsp 3
+
+#### Module
+
+- **Authentifizierung:** Enthält Funktionen zur Benutzeranmeldung und -Authentifizierung.
+- Bsp 2
+
+#### Services
+
+- **Datenabrufservice:** Kommuniziert mit dem Backend, um relevante Daten abzurufen und an die entsprechenden Komponenten weiterzuleiten.
+- **Benachrichtigungsservice:** Zuständig für die Anzeige von Benachrichtigungen, Errors und Warnungen für den Benutzer.
+
+
 ## TypeScript
+
+Unsere Trading Simulator-Anwendung profitiert von der Verwendung von TypeScript als Programmiersprache für das Frontend. TypeScript erweitert JavaScript um statische Typisierung, was die Codequalität und -Sicherheit verbessert. Hier werfen wir einen Blick darauf, wie TypeScript in unserem Projekt eingesetzt wird.
+
+### Warum TypeScript?
+
+TypeScript bietet folgende Vorteile:
+
+- **Statische Typisierung:** Frühzeitige Fehlererkennung und verbesserte Codequalität.
+- **Verbesserte Lesbarkeit:** Klare und gut strukturierte Codebasis.
+- **Tool-Unterstützung:** Umfangreiche Unterstützung durch Entwicklertools wie Autovervollständigung und Refactoring.
+
+### Integration in Angular
+
+TypeScript wird nahtlos in das Angular-Framework integriert. Hier sind einige der Schlüsselfunktionen von TypeScript in unserer Angular-Anwendung:
+
+#### Typisierte Modelle
+
+Alle Modelle für Handelsaktivitäten, Benutzerportfolios und andere relevante Daten sind in TypeScript typisiert. Dies erleichtert die Arbeit mit Datenstrukturen und sorgt für konsistente Datenverarbeitung im Frontend.
+
+#### Schnittstellen für Services
+
+Die Kommunikation mit Backend-Services erfolgt über definierte TypeScript-Schnittstellen. Dies erleichtert nicht nur die Integration, sondern ermöglicht auch eine klare Definition von Datenformaten und API-Aufrufen.
+
+#### Klassenbasierte Struktur
+
+Komponenten und Services sind in TypeScript als Klassen implementiert. Dies fördert eine objektorientierte Herangehensweise und erleichtert die Wartung und Erweiterung des Codes.
+
+Hier sind einige Beispiele von TypeScript-Codeabschnitten:
+
+```typescript
+// Beispiel für eine Handelsaktivität
+interface TradeActivity {
+  symbol: string;
+  quantity: number;
+  price: number;
+  timestamp: Date;
+}
+
+// Beispiel für einen Datenabrufservice
+class DataService {
+  async getTradeActivities(): Promise<TradeActivity[]> {
+    // Logik zum Abrufen von Handelsaktivitäten vom Backend
+  }
+}
+```
+
 
 ## SpringBoot
 
+Spring Boot bildet das Rückgrat unseres Trading Simulator-Projekts, indem es eine effiziente und skalierbare Backend-Infrastruktur bereitstellt. Hier erfahren Sie mehr über die Architektur und Funktionalitäten von Spring Boot in unserem Projekt.
+
+### Spring Boot im Trading Simulator
+
+Unser Trading Simulator verlässt sich auf Spring Boot als Backend-Framework, um eine zuverlässige und skalierbare Serverinfrastruktur bereitzustellen. In diesem Abschnitt erhalten Sie einen Überblick über die Architektur und Schlüsselfunktionen von Spring Boot in unserem Projekt.
+
+### Architekturübersicht
+
+Die Architektur des Spring-Boot-Backends ist in mehrere Module unterteilt:
+
+(**ICH WEIß NICHT OB WIR DIE AUFTEILUGN SO MACHEN **)
+#### 1. Controller
+
+- **TradeController:** Verwaltet HTTP-Anfragen im Zusammenhang mit Handelsaktivitäten.
+- **PortfolioController:** Zuständig für Anfragen bezüglich Benutzerportfolios.
+
+#### 2. Services
+
+- **TradeService:** Implementiert die Geschäftslogik für Handelsaktivitäten.
+- **PortfolioService:** Verwaltet die Aktualisierung und Abfrage von Benutzerportfolios.
+
+#### 3. Datenbankzugriff
+
+- **TradeRepository:** Kommuniziert mit der MySQL-Datenbank für Handelsaktivitäten.
+- **PortfolioRepository:** Verantwortlich für den Zugriff auf Benutzerportfolios in der Datenbank.
+
+### Integration mit Angular
+
+Die Kommunikation zwischen Angular-Frontend und Spring-Boot-Backend erfolgt über RESTful-APIs. Hierbei werden Daten im JSON-Format ausgetauscht, um eine nahtlose Integration zu gewährleisten.
+
+### Beispielcode aus dem Backend
+
+```java
+// Beispiel für einen Controller-Endpunkt
+@RestController
+@RequestMapping("/api/trade")
+public class TradeController {
+    
+    @Autowired
+    private TradeService tradeService;
+
+    @GetMapping("/activities")
+    public List<TradeActivity> getTradeActivities() {
+        return tradeService.getAllTradeActivities();
+    }
+
+    // Weitere Controller-Endpunkte für Handelsaktivitäten...
+}
+```
+
+
 ## MySQL
+
+MySQL dient als zuverlässige Datenbanklösung für unseren Trading Simulator. Erfahren Sie mehr über die Struktur und Verwendung von MySQL in unserem Projekt.
+
+Die Trading Simulator-Anwendung speichert ihre Daten zuverlässig in einer MySQL-Datenbank. In diesem Abschnitt werfen wir einen Blick auf die Struktur der Datenbank und wie sie in unserem Projekt integriert ist.
+
+## Datenbankstruktur
+
+Die MySQL-Datenbank ist/wird in mehrere Tabellen unterteilt, um verschiedene Aspekte der Handelsaktivitäten und Benutzerportfolios zu speichern:
+
+### 1. Handelsaktivitäten-Tabelle
+
+![ER Modell](https://user-images.githubusercontent.com/147487525/279342945-7a44ce47-9234-42d2-9b1f-c159ccb192fd.png)
+
+## Integration mit Spring Boot
+
+Die Spring-Boot-Anwendung kommuniziert über JPA (Java Persistence API) mit der MySQL-Datenbank. Hierbei werden die Entity-Klassen direkt auf die Datenbanktabellen abgebildet.
+
+### Beispielcode für eine Entity-Klasse
+
+```java
+@Entity
+@Table(name = "trade_activity")
+public class TradeActivity {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Column(nullable = false)
+    private String symbol;
+
+    @Column(nullable = false)
+    private int quantity;
+
+    @Column(nullable = false)
+    private double price;
+
+    @Column(nullable = false)
+    private LocalDateTime timestamp;
