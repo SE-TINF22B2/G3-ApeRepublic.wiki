@@ -134,13 +134,13 @@ MySQL dient als zuverlässige Datenbanklösung für unseren Trading Simulator. E
 
 Die Trading Simulator-Anwendung speichert ihre Daten zuverlässig in einer MySQL-Datenbank. In diesem Abschnitt werfen wir einen Blick auf die Struktur der Datenbank und wie sie in unserem Projekt integriert ist.
 
-## Datenbankstruktur
+### Datenbankstruktur
 
 Die MySQL-Datenbank ist/wird in mehrere Tabellen unterteilt, um verschiedene Aspekte der Handelsaktivitäten und Benutzerportfolios zu speichern:
 
 ![ER Modell](https://user-images.githubusercontent.com/147487525/279342945-7a44ce47-9234-42d2-9b1f-c159ccb192fd.png)
 
-## Integration mit Spring Boot
+### Integration mit Spring Boot
 
 Die Spring-Boot-Anwendung kommuniziert über JPA (Java Persistence API)??? mit der MySQL-Datenbank. Hierbei werden die Entity-Klassen direkt auf die Datenbanktabellen abgebildet.
 
