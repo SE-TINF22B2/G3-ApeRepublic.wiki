@@ -26,7 +26,7 @@ Unser Angular-Frontend ist modular aufgebaut und nutzt Angular-Komponenten, Modu
 - **Datenabrufservice:** Kommuniziert mit dem Backend, um relevante Daten abzurufen und an die entsprechenden Komponenten weiterzuleiten.
 - **Benachrichtigungsservice:** Zuständig für die Anzeige von Benachrichtigungen, Errors und Warnungen für den Benutzer.
 
-
+<br>
 
 ## **TypeScript**
 
@@ -75,7 +75,7 @@ class DataService {
 }
 ```
 
-
+<br>
 
 ## **SpringBoot**
 
@@ -129,7 +129,7 @@ public class TradeController {
 }
 ```
 
-
+<br>
 
 ## **MySQL**
 
