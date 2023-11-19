@@ -138,13 +138,11 @@ Die Trading Simulator-Anwendung speichert ihre Daten zuverlässig in einer MySQL
 
 Die MySQL-Datenbank ist/wird in mehrere Tabellen unterteilt, um verschiedene Aspekte der Handelsaktivitäten und Benutzerportfolios zu speichern:
 
-### 1. Handelsaktivitäten-Tabelle
-
 ![ER Modell](https://user-images.githubusercontent.com/147487525/279342945-7a44ce47-9234-42d2-9b1f-c159ccb192fd.png)
 
 ## Integration mit Spring Boot
 
-Die Spring-Boot-Anwendung kommuniziert über JPA (Java Persistence API) mit der MySQL-Datenbank. Hierbei werden die Entity-Klassen direkt auf die Datenbanktabellen abgebildet.
+Die Spring-Boot-Anwendung kommuniziert über JPA (Java Persistence API)??? mit der MySQL-Datenbank. Hierbei werden die Entity-Klassen direkt auf die Datenbanktabellen abgebildet.
 
 ### Beispielcode für eine Entity-Klasse
 
