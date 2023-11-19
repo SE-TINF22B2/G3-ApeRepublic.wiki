@@ -63,7 +63,6 @@ Das Speichern von Daten erfolgt in einer MySQL Datenbank.
 - Die Registrierung erfolgt über ein Online-Formular, das grundlegende Informationen wie Name, E-Mail-Adresse, Geburtsdatum und Passwort abfragt.
 - Die Anmeldung erfolgt über die Eingabe von E-Mail-Adresse und Passwort.
 - Benutzer können ihr Passwort jederzeit ändern.
-- Benutzer können ihr Passwort wiederherstellen.
 
  ## F10: Account Log Out
 > [User-Story](https://github.com/SE-TINF22B2/G3-ApeRepublic/discussions/29)
