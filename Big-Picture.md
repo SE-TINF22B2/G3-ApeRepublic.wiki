@@ -12,7 +12,7 @@ Unsere Anwendung ermöglicht es Nutzern ein Depot zu simulieren, Aktien und ETFs
 * Account anlegen
 * Aktien kaufen und verkaufen
 * Kurs graphisch darstellen
-* Trading Leaderboards
+* Traden gegen Freunden
 
 # Technische Details
 
