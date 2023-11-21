@@ -2,8 +2,6 @@
 
 Herzlich willkommen auf unserer GitHub Wiki-Seite! Hier findest du alles, was du über unser aufregendes Projekt wissen musst. Unsere Wiki-Struktur ist so konzipiert, dass du schnell und einfach alle relevanten Informationen finden kannst.
 
-## [🏠 Home 🏠](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki)
-
 **Hier sind die Hauptabschnitte unseres Wikis:**
 
 ## 💡 Allgemeines
