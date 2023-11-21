@@ -1,5 +1,5 @@
 **Navigation**
-## [🏠 Home](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki)
+## [🏠 Home 🏠](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki)
 
 ## 💡 Allgemeines
  ### [Big Picture](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Big-Picture)
