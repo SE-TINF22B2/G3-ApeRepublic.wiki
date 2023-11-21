@@ -8,7 +8,7 @@ Herzlich willkommen auf unserer GitHub Wiki-Seite! Hier findest du alles, was du
 Unter [Big Picture](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Big-Picture) bieten wir einen umfassenden Überblick über unser Projekt. Hier erfährst du, welche Ziele wir verfolgen und wie das Gesamtbild unseres Projekts aussieht.
 
 ## 🚩 Anforderungen
-Erfahre mehr über die grundlegenden [Anforderungen](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Anforderungen#anforderungen) unseres Projekts und entdecke, welche [optionalen Funktionen](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Anforderungen#optionale-funktionen) zur Verfügung stehen.
+Erfahre mehr über die grundlegenden [Anforderungen](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Anforderungen#anforderungen) unseres Projekts und entdecke, welche [optionalen Funktionen](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Anforderungen#optionale-funktionen) für die Zukunft geplant sind.
 
 ## 🛤️ Architektur
 In diesem Abschnitt geben wir dir eine [Übersicht](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Achitektur#%C3%BCbersicht) über die Architektur unseres Projekts. Erfahre außerdem, welche [Technologien](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Achitektur#technologien) wir verwenden und wie sie zu unserem Gesamtkonzept beitragen.
