@@ -1,7 +1,8 @@
 **Navigation**
+## [🏠 Home](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki)
+<hr>
 
 ## 💡 Allgemeines
- ### [Home](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki)
  ### [Big Picture](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Big-Picture)
 
 ## 🚩Anforderungen
