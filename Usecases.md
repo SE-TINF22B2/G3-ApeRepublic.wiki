@@ -34,7 +34,9 @@ oder (muss im Team noch über Mockup besprechen)
 **5-Voraussetzung**
 
 1-Der Benutzer ist noch nicht angemeldet
+
 2-Der Benutzer meldet sich mit username und Password an 
+
 3-Wenn Benutzer vergisst den Password, kann er ein neues erstellen
 
 
