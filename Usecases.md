@@ -82,3 +82,31 @@ https://miro.com/app/board/uXjVNNh9vPE=/
 3-Erstellen ein Account ermöglicht durch Benutzername und ein sicheres Passwort
 
 
+# Usecase Passwort vergessen Seite 
+
+***
+
+**1-Brief Description**
+
+In diesem Usecase kann ein Benutzer seine Email eingeben, um ein neues Passwort zu erstellen.
+
+
+**2-UI Design**
+
+![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/d32b6e4e-9402-4206-aa66-22932342ea1d)
+
+
+**3-Flow of events**  
+
+**4-Sequenzdiagram (falls Vorhanden)**
+
+**5-Voraussetzung**
+1-Der Benutzer hat vorher sich vorher angemeldet 
+
+2- Der Benutzer hat sein Passwort vergessen
+
+3- Der Benutzer soll sein Email eingeben, um ein neues Passwort erstellen zu können.
+
+
+
+
