@@ -1,4 +1,4 @@
-# Usecase Login
+# Usecase Login Seite
 
 ***
 
@@ -43,7 +43,7 @@ oder (muss im Team noch über Mockup besprechen)
 
 
 
-# Usecase Registrierung 
+# Usecase Registrierung Seite
 
 ***
 
