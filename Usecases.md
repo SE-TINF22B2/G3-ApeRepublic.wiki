@@ -97,10 +97,13 @@ In diesem Usecase kann ein Benutzer seine Email eingeben, um ein neues Passwort 
 
 
 **3-Flow of events**  
+Nichts
 
 **4-Sequenzdiagram (falls Vorhanden)**
+Nichts
 
 **5-Voraussetzung**
+
 1-Der Benutzer hat vorher sich vorher angemeldet 
 
 2- Der Benutzer hat sein Passwort vergessen
