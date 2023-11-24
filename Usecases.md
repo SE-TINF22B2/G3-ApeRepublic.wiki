@@ -48,3 +48,35 @@ oder (muss im Team noch über Mockup besprechen)
 ***
 
 
+**1-Brief Description**
+
+
+
+Dieser Use Case ermöglicht es einem Benutzer, ein neues Konto zu erstellen.
+
+
+
+**2- UI-Design**
+
+![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/db860742-3eac-494a-8068-31a8699dde05)
+
+**3-Flow of Events**
+https://miro.com/app/board/uXjVNQdfK18=/
+
+![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/a0d6d9d2-24c9-40e4-b99c-a3f2a6292404)
+
+
+**4- Sequenzdiagram(Falls Vorhanden)**  
+https://miro.com/app/board/uXjVNNh9vPE=/
+
+![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/71bf1ad7-e897-4929-bb02-d357ff2867fe)
+
+
+**5-Voraussetzungen**
+
+
+1- Der Benutzer hat noch nicht ein Account
+2- Der Benutzer besucht der Register Page
+3-Erstellen ein Account ermöglicht durch Benutzername und ein sicheres Passwort
+
+
