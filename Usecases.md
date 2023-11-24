@@ -19,7 +19,7 @@ oder (muss im Team noch über Mockup besprechen)
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/ea38ec6a-0cfd-4f16-850f-003fee3fe6e0)
 
 
-**3-Flow of events**
+**3-Flow of events**  https://miro.com/app/board/uXjVNRngQFM=/
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/ae84a7bb-b865-4407-bcad-4aedd31c997d)
 
