@@ -104,7 +104,7 @@ Nichts
 
 **5-Voraussetzung**
 
-1-Der Benutzer hat vorher sich vorher angemeldet 
+1-Der Benutzer hat bereits ein Account 
 
 2- Der Benutzer hat sein Passwort vergessen
 
