@@ -76,7 +76,9 @@ https://miro.com/app/board/uXjVNNh9vPE=/
 
 
 1- Der Benutzer hat noch nicht ein Account
+
 2- Der Benutzer besucht der Register Page
+
 3-Erstellen ein Account ermöglicht durch Benutzername und ein sicheres Passwort
 
 
