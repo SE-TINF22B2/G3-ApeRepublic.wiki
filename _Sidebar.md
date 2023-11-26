@@ -6,7 +6,7 @@
 
 ## 🚩Anforderungen
  ### [Anforderungen](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Anforderungen#anforderungen)
- ### [Use Cases](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Usecases)
+ ### [Use Cases](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Use+cases)
 
  ### [Optionale Funktionen](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Anforderungen#optionale-funktionen)
 
