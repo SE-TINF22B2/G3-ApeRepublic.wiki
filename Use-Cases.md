@@ -111,6 +111,67 @@ Nichts
 
 3- Der Benutzer soll sein Email eingeben, um ein neues Passwort erstellen zu können.
 
+## Use Case: Aktienkauf im Trading Simulator
 
+### Beschreibung:
+Ein Anwender möchte im Trading Simulator Aktien kaufen, um seine Handelsstrategien zu testen und Erfahrungen im virtuellen Handel zu sammeln. 
+
+Der folgende Use Case beschreibt den Prozess des Aktienkaufs in der Trading Simulator Web-Anwendung.
+
+
+### Akteur:
+- **User:** Der Anwender, der die Trading Simulator Web-Anwendung verwendet.
+
+### Vorbedingungen:
+- Der User hat sich erfolgreich in der Trading Simulator Web-Anwendung angemeldet.
+- Der User hat ein virtuelles Konto mit ausreichendem Guthaben erstellt.
+- Der User hat (...)
+
+### Hauptablauf:
+
+1. Der User navigiert zur Handelsseite im Angular-Frontend der Web-Anwendung.
+
+3. Der User wählt eine bestimmte Aktie aus der Liste der verfügbaren Aktien aus, die er kaufen möchte indem er die ISIN (Symbol) der Aktie in die Suchleiste eigibt.
+
+4. Die Web-Anwendung zeigt dem User detaillierte Informationen zur ausgewählten Aktie an, einschließlich des aktuellen Kurses, Handelshistorie und möglicher Handelsgebühren.
+
+5. Der User gibt die Anzahl der Aktien ein, die er kaufen möchte.
+
+6. Die Angular-Komponenten erfassen die Usereingaben und senden eine Anfrage an den TradeController im Spring-Boot-Backend.
+
+6. Der aktuelle Kurspreis wird abgefragt und der Gesamtpreis wird kalkuliert und angezeigt.
+
+7. Der User bestätigt die Transaktion.
+
+8. Der Server überprüft das virtuelle Konto des Users, um sicherzustellen, dass ausreichendes Guthaben vorhanden ist.
+
+9. Falls ausreichendes Guthaben vorhanden ist, wird die Handelsaktivität in der Datenbank gespeichert, und der entsprechende Geldbetrag wird vom virtuellen Konto des Users abgezogen.
+
+10. Der Server gibt eine Bestätigung an den Client zurück, der daraufhin eine Erfolgsmeldung an die Angular-Komponenten sendet.
+
+11. Die Angular-Komponenten aktualisieren die Useroberfläche, um die neuen Positionen des Users und die aktualisierte Kontobalance anzuzeigen.
+
+### Alternativer Ablauf:
+
+- Falls das virtuelle Konto des Users nicht ausreichend Guthaben aufweist, wird die Transaktion abgelehnt. Der User erhält eine entsprechende Fehlermeldung, und die Handelsaktivität wird nicht durchgeführt.
+
+### Nachbedingungen:
+- Die Datenbank enthält einen Eintrag für die (nicht) durchgeführte Handelsaktivität des Users.
+- Die Useroberfläche zeigt aktualisierte Informationen zu den Kontopositionen und der Kontobalance des Users.
+
+
+## Use Case: Usersuche nach eindeutiger ID im Trading Simulator
+
+### Beschreibung:
+Ein Benutzer möchte im Trading Simulator einen anderen Benutzer über eine eindeutige ID suchen, um dessen Handelsaktivitäten oder Portfolio anzusehen. Der folgende Use Case beschreibt den Prozess der Usersuche nach einer eindeutigen ID in der Trading Simulator Web-Anwendung.
+
+### Akteure:
+- **Suchender Benutzer:** Der Anwender, der die Trading Simulator Web-Anwendung verwendet und nach einem anderen Benutzer sucht.
+- **Gesuchter Benutzer:** Der Benutzer, den der Suchende finden möchte.
+
+### Vorbedingungen:
+- Der Suchende Benutzer hat sich erfolgreich in der Trading Simulator Web-Anwendung angemeldet.
+
+### Hauptablauf:
 
 
