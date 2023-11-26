@@ -1,4 +1,6 @@
-# Usecase Login Seite
+# Use Cases
+
+## Usecase Login Seite
 
 ***
 
@@ -43,7 +45,7 @@ oder (muss im Team noch über Mockup besprechen)
 
 
 
-# Usecase Registrierung Seite
+## Usecase Registrierung Seite
 
 ***
 
@@ -82,7 +84,7 @@ https://miro.com/app/board/uXjVNNh9vPE=/
 3-Erstellen ein Account ermöglicht durch Benutzername und ein sicheres Passwort
 
 
-# Usecase Passwort vergessen Seite 
+## Usecase Passwort vergessen Seite 
 
 ***
 
