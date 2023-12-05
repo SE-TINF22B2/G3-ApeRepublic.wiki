@@ -5,7 +5,7 @@
  ### [Big Picture](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Big-Picture)
 
 ## 🚩Anforderungen
- ### [Anforderungen](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Anforderungen#anforderungen)
+ ### [Funktionale Anforderungen](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Anforderungen#funktionale-anforderungen)
  ### [Use Cases](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Use+cases)
 
  ### [Optionale Funktionen](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Anforderungen#optionale-funktionen)
