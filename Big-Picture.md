@@ -20,5 +20,5 @@ ApeRepublic soll als Web-basierte Anwendung implementiert werden. Zur Hilfe soll
 Essentielle Informationen für die Anwendung wie Aktienkurse, Unternehmensinformationen, etc. werden per (beinahe Echtzeit) von der REST-API Finnhub bereitgestellt.
 
 * Frontend: Angular (TypeScript)
-* Backend SpringBoot (Java)
-* Database MySql
+* Backend: SpringBoot (Java)
+* Database: MySql
