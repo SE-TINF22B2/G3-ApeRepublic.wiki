@@ -1,4 +1,4 @@
-# Anforderungen
+# Funktionale Anforderungen
  ## F01: Aktien kaufen
 > [User-Story](https://github.com/SE-TINF22B2/G3-ApeRepublic/discussions/12)
 
