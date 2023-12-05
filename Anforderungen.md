@@ -77,7 +77,7 @@ Nutzer können sich sicher aus ihren Konten ausloggen, um die Privatsphäre und 
 Im Falle eines vergessenen Passworts bietet ApeRepublic die Möglichkeit, eine E-Mail zur Wiederherstellung des Passworts zu senden. Benutzer können ihre E-Mail-Adresse eingeben, und die Plattform wird eine automatisierte Nachricht mit Anweisungen zur Passwortwiederherstellung an die angegebene E-Mail-Adresse senden. Dies gewährleistet, dass Benutzer einfach und sicher wieder auf ihre Konten zugreifen können, falls sie ihr Passwort vergessen haben.
 
  ## ETF Trading
-Neben dem Handel mit einzelnen Aktien bietet ApeRepublic auch die Möglichkeit, Exchange Traded Funds (ETFs) zu handeln. ETFs sind Investmentfonds, die an Börsen wie Aktien gehandelt werden. Benutzer können ETFs in ihr Portfolio aufnehmen und von der Diversifizierung und den Anlagechancen profitieren, die ETFs bieten.
+Neben dem Handel mit einzelnen Aktien bietet ApeRepublic auch die Möglichkeit, Exchange Traded Funds (ETFs) zu handeln. ETFs sind Investmentfonds, die an Börsen wie Aktien (Wertpapier) gehandelt werden. Benutzer können ETFs in ihr Portfolio aufnehmen und von der Diversifizierung und den Anlagechancen profitieren, die ETFs bieten.
 
  ## Mehrere Portfolios
 Die Plattform ermöglicht es Benutzern, mehrere Portfolios zu erstellen und zu verwalten. Dies ist besonders nützlich, wenn Benutzer verschiedene Anlagestrategien oder -ziele verfolgen möchten. Jedes Portfolio kann individuell konfiguriert und gehandhabt werden, wodurch Nutzer eine breite Palette von Handelsaktivitäten organisieren können
