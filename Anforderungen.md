@@ -33,7 +33,7 @@ Benutzer können detaillierte Charts für einzelne Aktien anzeigen, um den histo
 Das Portfolio kann in Form von Diagrammen dargestellt werden, um die Performance (und Verteilung) der gehaltenen Aktien zu visualisieren. Diese visuelle Darstellung ermöglicht es Nutzern, ihre Portfoliozusammensetzung und Performance auf einen Blick zu überwachen.
 - Die Charts können verschiedene Kennzahlen anzeigen, z. B. die Gesamtperformance des Portfolios und die Verteilung des Portfolios.
 
- ## F06: Kennwerte einer Aktien anzeigen
+ ## F06: Kennwerte einer Aktie anzeigen
 > [User-Story](https://github.com/SE-TINF22B2/G3-ApeRepublic/discussions/15)
 
 ApeRepublic bietet umfassende Informationen zu Aktien, darunter fundamentale Kennzahlen wie Name, Beschreibung, (Kurs-Gewinn-Verhältnis (P/E)), Dividendenrendite und weitere wichtige Finanzdaten.
