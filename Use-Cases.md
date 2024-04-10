@@ -2,9 +2,9 @@
 ## Usecase Login Seite
 ***
 
-**1-Brief Description**
+**1-Issue**
 
-In diesem Usecase kann sich ein Benutzer mit einem Konto anmelden.
+Als ein Benutzer will ich mich auf ApeRepublic mit meiner Konto anmelden.
 
 
 **2-UI Design**
