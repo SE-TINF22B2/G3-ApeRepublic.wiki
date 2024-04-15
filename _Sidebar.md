@@ -15,4 +15,4 @@
  ### [Technologien](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Achitektur#technologien)
 
 ## FrontEnd-Guide
- ### [Rules]https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/FrontEnd%E2%80%90Guide-(in-Bearbeitung)
+ ### [Rules](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/FrontEnd%E2%80%90Guide-(in-Bearbeitung))
