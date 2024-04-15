@@ -13,3 +13,6 @@
 ## 🛤️ Architektur
  ### [Übersicht](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Achitektur#%C3%BCbersicht)
  ### [Technologien](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Achitektur#technologien)
+
+## FrontEnd-Guide
+ ### https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/FrontEnd%E2%80%90Guide-(in-Bearbeitung)
