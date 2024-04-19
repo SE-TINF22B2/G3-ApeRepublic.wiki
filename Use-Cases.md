@@ -1,13 +1,27 @@
 
 ## Usecase Login Seite
-***
 
-**1-Issue**
+
+**1-Beschreibung**
 
 Als ein Benutzer will ich mich auf ApeRepublic mit meiner Konto anmelden.
+Der folgende Use Case beschreibt den Prozess des LogIn in der Trading Simulator Web-Anwendung
+
+**2-Akteur:**
+ 
+**User:** Der Anwender, der die Trading Simulator Web-Anwendung verwendet.
 
 
-**2-UI Design**
+**3-Voraussetzung**
+
+1-Der Benutzer ist noch nicht angemeldet, aber er hat ein Account auf ApeRepublic
+
+2-Der Benutzer meldet sich mit username und Password an 
+
+3-Wenn Benutzer vergisst den Password, kann er ein neues erstellen
+
+
+**4-UI Design**
 
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/5a9dba5a-09aa-4715-b2c2-f85d41efed75)
@@ -19,7 +33,7 @@ oder (muss im Team noch über Mockup besprechen)
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/ea38ec6a-0cfd-4f16-850f-003fee3fe6e0)
 
 
-**3-Flow of events**  https://miro.com/app/board/uXjVNRngQFM=/
+**5-Flow of events**  https://miro.com/app/board/uXjVNRngQFM=/
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/ae84a7bb-b865-4407-bcad-4aedd31c997d)
 
@@ -33,13 +47,7 @@ oder (muss im Team noch über Mockup besprechen)
 
 
 
-**5-Voraussetzung**
 
-1-Der Benutzer ist noch nicht angemeldet
-
-2-Der Benutzer meldet sich mit username und Password an 
-
-3-Wenn Benutzer vergisst den Password, kann er ein neues erstellen
 
 
 
