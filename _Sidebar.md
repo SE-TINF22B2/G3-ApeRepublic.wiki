@@ -14,4 +14,4 @@
  ### [Übersicht](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Achitektur#%C3%BCbersicht)
  ### [Technologien](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Achitektur#technologien)
 
-## [📕 Regelwerk](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Regelwerk)
+## [📕 Projekthandbuch](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Projekthandbuch)
