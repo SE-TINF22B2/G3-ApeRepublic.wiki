@@ -16,4 +16,5 @@ In diesem Abschnitt geben wir dir eine [Übersicht](https://github.com/SE-TINF22
 ## 📕 Regelwerk
 [Hier](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Regelwerk) sind die Regeln und Richtlinien für das Projekt aufgeführt. Es enthält Informationen darüber, wie Entwicklungsprozesse durchgeführt werden sollen, wie Änderungen implementiert werden und wie die Zusammenarbeit innerhalb des Teams erfolgt.
 
+
 Wir hoffen, dass diese Struktur dir dabei hilft, dich schnell zurechtzufinden und alle benötigten Informationen problemlos zu finden. Viel Spaß beim Erkunden unseres Wikis! 🚀
