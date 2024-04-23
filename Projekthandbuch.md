@@ -26,7 +26,7 @@ Weitere Rollen:
 Wöchentliche Statusreports zu dem Projekt werden [hier](https://github.com/SE-TINF22B2/G3-ApeRepublic/discussions/categories/statusreports) veröffentlicht.
 
 # Zeiterfassung
-//TODO
+Die Zeiterfassung wird von jedem Teammitglied selbständig erfasst. Diese Zeiten werden in den wöchtenlichen Statusreports dokumentiert.
 
 # Aufwandsschätzung für Issues
 Für die Aufwandsschätzung benutzen wir die (modifizierten) Fibonacci Zahlen für die Story Points.
