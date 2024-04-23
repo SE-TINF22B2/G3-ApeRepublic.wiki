@@ -1,5 +1,19 @@
 Dieses Dokument enthält wichtige Informationen zur Organisation und Durchführung des Projekts.
 
+# Rollen
+|Person     |Zuständigkeit     |
+|-----------|------------------|
+|Anisa      |Datenbank|
+|Elnaz      |Frontend|
+|Marc       |Backend|
+|Matej      |API, Backend|
+|Simon      |Frontend|
+
+Weitere Rollen:
+* Dokumentationsbeauftragter: Matej
+* Zeitkoordinator: Anisa
+* Scrup Master: Marc
+
 # Sprachen
 |      | Sprache |
 |------|---------|
@@ -13,8 +27,6 @@ Wöchentliche Statusreports zu dem Projekt werden [hier](https://github.com/SE-T
 
 # Zeiterfassung
 //TODO
-
-# Rollen
 
 # Aufwandsschätzung für Issues
 Für die Aufwandsschätzung benutzen wir die (modifizierten) Fibonacci Zahlen für die Story Points.
