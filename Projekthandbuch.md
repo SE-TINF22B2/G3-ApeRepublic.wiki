@@ -1,3 +1,21 @@
+Dieses Dokument enthält wichtige Informationen zur Organisation und Durchführung des Projekts.
+
+# Sprachen
+|      | Sprache |
+|------|---------|
+|Dokumentation| Deutsch|
+|Statusreport| Detusch|
+|Code| Englisch|
+|Issues| Deutsch|
+
+# Statusreports
+Wöchentliche Statusreports zu dem Projekt werden [hier](https://github.com/SE-TINF22B2/G3-ApeRepublic/discussions/categories/statusreports) veröffentlicht.
+
+# Zeiterfassung
+//TODO
+
+# Rollen
+
 # Aufwandsschätzung für Issues
 Für die Aufwandsschätzung benutzen wir die (modifizierten) Fibonacci Zahlen für die Story Points.
 
