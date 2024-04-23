@@ -54,3 +54,7 @@ Es ist absichtlich so gemacht, dass die SP keine direkte Umwandlung in Arbeitsst
 * es wird vorerst mit dem Material Design von Angular gearbeitet
 * Styles sollen so viel wie möglich in den scss-Dateien definiert werden (und nicht direkt im html, es sei denn es ist wirklich nicht   wichtig)
 * komponentenübergreifende Änderungen sollen abgesprochen werden
+
+# Glossar
+|Begriff     |Beschreibung                              |
+|------------|------------------------------------------|
