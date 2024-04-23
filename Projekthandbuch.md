@@ -58,3 +58,4 @@ Es ist absichtlich so gemacht, dass die SP keine direkte Umwandlung in Arbeitsst
 # Glossar
 |Begriff     |Beschreibung                              |
 |------------|------------------------------------------|
+|User| Nutzer|
