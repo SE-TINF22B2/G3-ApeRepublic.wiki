@@ -103,16 +103,19 @@ Die Architektur des Spring-Boot-Backends ist in mehrere Module unterteilt:
 
 - **TradeController:** Verwaltet HTTP-Anfragen im Zusammenhang mit Handelsaktivitäten.
 - **PortfolioController:** Zuständig für Anfragen bezüglich Benutzerportfolios.
+- **UserAuthController:** Bedient RESTful-API-Anfragen zur Nutzer-Authentifizierung
 
 #### 2. Services
 
 - **TradeService:** Implementiert die Geschäftslogik für Handelsaktivitäten.
 - **PortfolioService:** Verwaltet die Aktualisierung und Abfrage von Benutzerportfolios.
+- **UserAuthService:** Implementiert das Handhaben von Authentifizierungs- und Sitzungsanfragen.
 
 #### 3. Datenbankzugriff
 
 - **TradeRepository:** Kommuniziert mit der MySQL-Datenbank für Handelsaktivitäten.
 - **PortfolioRepository:** Verantwortlich für den Zugriff auf Benutzerportfolios in der Datenbank.
+- **UserRepository:** Schnittstelle zur User-Datenbank
 
 ### Integration mit Angular
 
