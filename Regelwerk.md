@@ -1,13 +1,26 @@
 # Aufwandsschätzung für Issues
-Für die Aufwandsschätzung benutzen wir die (modifizierten) Fibonacci Zahlen für die Story Points.[^1]
+Für die Aufwandsschätzung benutzen wir die (modifizierten) Fibonacci Zahlen für die Story Points.
+
 0,5 - 1 - 2 - 3 - 5 - 8
 
 Legende:
-0,5 SP -> Leichte Aufgaben, hauptsächlich Dokumentation und ähnliches
-1 SP    -> Leichte Aufgaben, z.B. Performanceoptimierung oder Bugfix
-2 SP    -> Leichtere Aufgaben, Codeveränderungen, meist keine neuen Program-Funktionen
-3 SP    -> Mittelgroße Aufgaben, größere Codeänderungen
-5 SP    -> Umfangreiche Aufgaben, größere Codeänderungen, die Recherche benötigen
-8 SP    -> Sehr große Aufgaben, es soll überprüft werden, ob man die Aufgabe in kleinere zerbrechen könnte
+* 0,5 SP  -> Leichte Aufgaben, hauptsächlich Dokumentation und ähnliches
+* 1 SP    -> Leichte Aufgaben, z.B. Performanceoptimierung oder Bugfix
+* 2 SP    -> Leichtere Aufgaben, Codeveränderungen, meist keine neuen Program-Funktionen
+* 3 SP    -> Mittelgroße Aufgaben, größere Codeänderungen
+* 5 SP    -> Umfangreiche Aufgaben, größere Codeänderungen, die Recherche benötigen
+* 8 SP    -> Sehr große Aufgaben, es soll überprüft werden, ob man die Aufgabe in kleinere zerbrechen könnte
 
-[^1]: Es ist absichtlich, dass die SP keine direkte Umwandlung in Arbeitsstunden haben. #NoTimeEstimation
+Es ist absichtlich so gemacht, dass die SP keine direkte Umwandlung in Arbeitsstunden haben. #NoTimeEstimation
+
+# Frontend Guide
+
+* Seiten-Komponente sollen immer mit “page-“ beginnen, Komponente innerhalb der Page nicht
+  Beispielkomponente: page-logIn, page-main, table, graph, page-signIn
+* Alle Divs in der Anwendung sind per default mit “display: flex” definiert
+* Die Anwendung wird standardweise mit “Prozent” skaliert
+* Services sind im Ordner “services” zu erstellen
+* Icons und Bilder werden im Ordner “assets” gespeichert
+* es wird vorerst mit dem Material Design von Angular gearbeitet
+* Styles sollen so viel wie möglich in den scss-Dateien definiert werden (und nicht direkt im html, es sei denn es ist wirklich nicht   wichtig)
+* komponentenübergreifende Änderungen sollen abgesprochen werden
