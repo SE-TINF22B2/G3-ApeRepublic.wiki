@@ -47,7 +47,7 @@ oder (muss im Team noch über Mockup besprechen)
 Falls der User sein Passwort vergisst, kann er an Passwort vergessen linken um neues Passwort zu erstellen. 
 
 **8- Alternative Ablauf**
-- Die Datenbank erhält den Login Daten. Falls Anmeldeinformationen korrekt eingetragen wurde, wird der User zum Main Page geführt
+- Die Datenbank erhält den Login Daten. Falls Anmeldeinformationen korrekt eingetragen wurde, kann der Benutzer zum Main Page erreichen
 
 
 
