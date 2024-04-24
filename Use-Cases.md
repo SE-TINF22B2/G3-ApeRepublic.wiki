@@ -166,8 +166,9 @@ Der folgende Use Case beschreibt den Prozess des Aktienkaufs in der Trading Simu
 
 - Falls das virtuelle Konto des Users nicht ausreichend Guthaben aufweist, wird die Transaktion abgelehnt. Der User erhält eine entsprechende Fehlermeldung, und die Handelsaktivität wird nicht durchgeführt.
 
-
-
+### Nachbedingungen:
+- Die Datenbank enthält einen Eintrag für die (nicht) durchgeführte Handelsaktivität des Users.
+- Die Useroberfläche zeigt aktualisierte Informationen zu den Kontopositionen und der Kontobalance des Users.
 
 
 ## Use Case: Usersuche nach eindeutiger ID im Trading Simulator
