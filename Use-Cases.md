@@ -39,14 +39,14 @@ oder (muss im Team noch über Mockup besprechen)
 
 
 
-**4-Sequenzdiagram (falls Vorhanden)**
+**6-Sequenzdiagram (falls Vorhanden)**
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/31008ffb-2b61-4909-b571-4c55ad62c912)
 
-**5- Alternative Ablauf**
+**7- Alternative Ablauf**
 Falls der User sein Passwort vergisst, kann er an Passwort vergessen linken um neues Passwort zu erstellen. 
 
-**6- Alternative Ablauf**
+**8- Alternative Ablauf**
 - Die Datenbank erhält den Login Daten. Falls Anmeldeinformationen korrekt eingetragen wurde, wird der User zum Main Page geführt
 
 
