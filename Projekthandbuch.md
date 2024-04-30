@@ -12,7 +12,7 @@ Dieses Dokument enthält wichtige Informationen zur Organisation und Durchführu
 Weitere Rollen:
 * Dokumentationsbeauftragter: Matej
 * Zeitkoordinator: Anisa
-* Scrup Master: Marc
+* Scrum Master: Marc
 
 # Sprachen
 |      | Sprache |
