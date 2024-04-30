@@ -18,7 +18,7 @@ Weitere Rollen:
 |      | Sprache |
 |------|---------|
 |Dokumentation| Deutsch|
-|Statusreport| Detusch|
+|Statusreport| Deutsch|
 |Code| Englisch|
 |Issues| Deutsch|
 
