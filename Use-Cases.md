@@ -68,9 +68,11 @@ Dieser Use Case ermöglicht es einem Benutzer, ein neues Konto zu erstellen.
 
 ### Voraussetzung:
 
-1-Der Benutzer hat keinen Account auf ApeRepublic.
-2-Der Benutzer benötigt einen eindeutigen Name und Email, unter dem ApeRepublic erreichbar ist. Diese Name und Emali sollte noch nicht von jemand anderem registriert worden sein.
-3-Der Benutzer benötigt ein gültiges Passwort, um die Sicherheit seines Kontos zu gewährleisten
+1. Der Benutzer hat keinen Account auf ApeRepublic.
+
+2. Der Benutzer benötigt einen eindeutigen Name und Email, unter dem ApeRepublic erreichbar ist. Diese Name und Emali sollte noch nicht von jemand anderem registriert worden sein.
+
+3. Der Benutzer benötigt ein gültiges Passwort, um die Sicherheit seines Kontos zu gewährleisten
 
 ### UI Design:
 
