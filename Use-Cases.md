@@ -14,11 +14,11 @@ Der folgende Use Case beschreibt den Prozess des LogIn in der Trading Simulator 
 
 **3-Voraussetzung**
 
-1-Der Benutzer ist noch nicht angemeldet, aber er hat ein Account auf ApeRepublic
+* Der Benutzer ist noch nicht angemeldet, aber er hat ein Account auf ApeRepublic
 
-2-Der Benutzer meldet sich mit username und Password an 
+* Der Benutzer meldet sich mit username und Password an 
 
-3-Wenn Benutzer vergisst den Password, kann er ein neues erstellen
+* Wenn Benutzer vergisst den Password, kann er ein neues erstellen
 
 
 **4-UI Design**
