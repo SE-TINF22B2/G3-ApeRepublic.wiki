@@ -47,7 +47,9 @@ oder (muss im Team noch über Mockup besprechen)
 Falls der User sein Passwort vergisst, kann er an Passwort vergessen linken um neues Passwort zu erstellen. 
 
 ### Nachbedingung:
-- Die Datenbank erhält den Login Daten. Falls Anmeldeinformationen korrekt eingetragen wurde, kann der Benutzer zum Main Page erreichen
+*
+***
+ * Die Datenbank erhält den Login Daten. Falls Anmeldeinformationen korrekt eingetragen wurde, kann der Benutzer zum Main Page erreichen
 
 
 
@@ -79,19 +81,21 @@ Dieser Use Case ermöglicht es einem Benutzer, ein neues Konto zu erstellen.
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/db860742-3eac-494a-8068-31a8699dde05)
 
 
-### Flow of events https://miro.com/app/board/uXjVNQdfK18=/
+### Flow of events: https://miro.com/app/board/uXjVNQdfK18=/
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/a0d6d9d2-24c9-40e4-b99c-a3f2a6292404)
 
 
-### Sequenzdiagram(Falls Vorhanden)**  
+### Sequenzdiagram:
+
 https://miro.com/app/board/uXjVNNh9vPE=/
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/71bf1ad7-e897-4929-bb02-d357ff2867fe)
 
 
 ### Nachbedingung:
-Nachdem ein Benutzer seine Registrierungsdaten eingegeben hat ( Benutzername, E-Mail, Passwort), werden diese Informationen in Datenbank gespeichert, um später auf sie zugreifen zu können, wenn der Benutzer sich anmeldet oder andere Aktionen ausführt.
+
+* Nachdem ein Benutzer seine Registrierungsdaten eingegeben hat ( Benutzername, E-Mail, Passwort), werden diese Informationen in Datenbank gespeichert, um später auf sie zugreifen zu können, wenn der Benutzer sich anmeldet oder andere Aktionen ausführt.
 
 
 
@@ -188,3 +192,4 @@ Ein Benutzer möchte im Trading Simulator einen anderen Benutzer über eine eind
 ![Usersuche Flowchart](https://private-user-images.githubusercontent.com/147487525/282704990-7aafb85c-cf70-4ec7-ad1d-cf7d3356368f.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTEiLCJleHAiOjE3MDEwMDA3ODcsIm5iZiI6MTcwMTAwMDQ4NywicGF0aCI6Ii8xNDc0ODc1MjUvMjgyNzA0OTkwLTdhYWZiODVjLWNmNzAtNGVjNy1hZDFkLWNmN2QzMzU2MzY4Zi5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBSVdOSllBWDRDU1ZFSDUzQSUyRjIwMjMxMTI2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDIzMTEyNlQxMjA4MDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05YmI1NDA1ZGM0NzZiYTg5ZTQxNTY1NTMxZWMxOGU3MTdmYjQ1MWZjMTYwZjljYTRhNzBhM2M4YjcxNWIyZGQ5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.hQ90MduBV8XIP7UoEjJo0NGW_0OJrHwNys1_GSs2BPc)
 
 
+* 
