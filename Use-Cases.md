@@ -53,72 +53,70 @@ Falls der User sein Passwort vergisst, kann er an Passwort vergessen linken um n
 
 
 
-## Usecase Registrierung Seite
+## Usecase Registrierung
 
 ***
 
 
-**1-Brief Description**
-
-
+### Beschreibung:
 
 Dieser Use Case ermöglicht es einem Benutzer, ein neues Konto zu erstellen.
 
+### Aktuer:
 
+**User:** Der Anwender, der die Trading Simulator Web-Anwendung verwendet.
 
-**2- UI-Design**
+### Voraussetzung:
+
+1-Der Benutzer hat keinen Account auf ApeRepublic.
+2-Der Benutzer benötigt einen eindeutigen Name und Email, unter dem ApeRepublic erreichbar ist. Diese Name und Emali sollte noch nicht von jemand anderem registriert worden sein.
+3-Der Benutzer benötigt ein gültiges Passwort, um die Sicherheit seines Kontos zu gewährleisten
+
+### UI Design:
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/db860742-3eac-494a-8068-31a8699dde05)
 
-**3-Flow of Events**
-https://miro.com/app/board/uXjVNQdfK18=/
+
+### Flow of events https://miro.com/app/board/uXjVNQdfK18=/
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/a0d6d9d2-24c9-40e4-b99c-a3f2a6292404)
 
 
-**4- Sequenzdiagram(Falls Vorhanden)**  
+### Sequenzdiagram(Falls Vorhanden)**  
 https://miro.com/app/board/uXjVNNh9vPE=/
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/71bf1ad7-e897-4929-bb02-d357ff2867fe)
 
 
-**5-Voraussetzungen**
+### Nachbedingung:
+Nachdem ein Benutzer seine Registrierungsdaten eingegeben hat ( Benutzername, E-Mail, Passwort), werden diese Informationen in Datenbank gespeichert, um später auf sie zugreifen zu können, wenn der Benutzer sich anmeldet oder andere Aktionen ausführt.
 
 
-1- Der Benutzer hat noch nicht ein Account
-
-2- Der Benutzer besucht der Register Page
-
-3-Erstellen ein Account ermöglicht durch Benutzername und ein sicheres Passwort
 
 
-## Usecase Passwort vergessen Seite 
+## Use case Passwort vergessen 
 
 ***
 
-**1-Brief Description**
+### Beschreibung
 
 In diesem Usecase kann ein Benutzer seine Email eingeben, um ein neues Passwort zu erstellen.
 
-
-**2-UI Design**
-
-![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/d32b6e4e-9402-4206-aa66-22932342ea1d)
-
-
-**3-Flow of events**  
-Nichts
-
-**4-Sequenzdiagram (falls Vorhanden)**
-Nichts
-
-**5-Voraussetzung**
+### Voraussetzung
 
 1-Der Benutzer hat bereits ein Account 
 
 2- Der Benutzer hat sein Passwort vergessen
 
 3- Der Benutzer soll sein Email eingeben, um ein neues Passwort erstellen zu können.
+
+
+### 2-UI Design
+
+![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/d32b6e4e-9402-4206-aa66-22932342ea1d)
+
+
+
 
 ## Use Case: Aktienkauf im Trading Simulator
 
