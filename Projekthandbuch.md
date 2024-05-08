@@ -9,7 +9,7 @@ Dieses Dokument enthält wichtige Informationen zur Organisation und Durchführu
 |Matej      |API, Backend|
 |Simon      |Frontend|
 
-Weitere Rollen:
+Weitere Rollen: //TODO genauer definieren
 * Dokumentationsbeauftragter: Matej
 * Zeitkoordinator: Anisa
 * Scrum Master: Marc
