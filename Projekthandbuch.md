@@ -57,13 +57,13 @@ Es ist absichtlich so gemacht, dass die SP keine direkte Umwandlung in Arbeitsst
 
 * Routing:
 
- * Default-Page: DepotSeite,
- * Falls kein SessionToken vorhanden bzw. nicht eingeloggt ist wird man auf die LoginSeite weitergeleitet,
- * Auf der LoginSeite kann man sich entweder einloggen oder zur RegistrierenSeite wechseln,
- * Bei erfolgreichem Einloggen/Registrieren bekommt man Zugang zur DepotSeite und die SessionToken,
- * Mithilfe der SessionToken muss sich der User zukünftig nicht mehr einloggen, 
- * Im Header kann man sich ausloggen, die Token wird entfernt und man wird auf die LoginSeite zurückgeleitet,
- * Der LogOut-Knopf wird nur angezeigt, wenn man eingeloggt ist
+*  * Default-Page: DepotSeite,
+*  * Falls kein SessionToken vorhanden bzw. nicht eingeloggt ist wird man auf die LoginSeite weitergeleitet,
+*  * Auf der LoginSeite kann man sich entweder einloggen oder zur RegistrierenSeite wechseln,
+*  * Bei erfolgreichem Einloggen/Registrieren bekommt man Zugang zur DepotSeite und die SessionToken,
+*  * Mithilfe der SessionToken muss sich der User zukünftig nicht mehr einloggen, 
+*  * Im Header kann man sich ausloggen, die Token wird entfernt und man wird auf die LoginSeite zurückgeleitet,
+*  * Der LogOut-Knopf wird nur angezeigt, wenn man eingeloggt ist
 
 
 
