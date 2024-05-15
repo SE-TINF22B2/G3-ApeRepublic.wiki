@@ -63,7 +63,9 @@ Es ist absichtlich so gemacht, dass die SP keine direkte Umwandlung in Arbeitsst
 * * Bei erfolgreichem Einloggen/Registrieren bekommt man Zugang zur DepotSeite und die SessionToken,
 * * Mithilfe der SessionToken muss sich der User zukünftig nicht mehr einloggen, 
 * * Im Header kann man sich ausloggen, die Token wird entfernt und man wird auf die LoginSeite zurückgeleitet,
-* * Der LogOut-Knopf wird nur angezeigt, wenn man eingeloggt ist
+*
+***
+ * Der LogOut-Knopf wird nur angezeigt, wenn man eingeloggt ist
 
 
 
