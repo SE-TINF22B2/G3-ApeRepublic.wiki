@@ -56,7 +56,6 @@ Es ist absichtlich so gemacht, dass die SP keine direkte Umwandlung in Arbeitsst
 * komponentenübergreifende Änderungen sollen abgesprochen werden
 
 * Routing:
-
 *  * Default-Page: DepotSeite,
 *  * Falls kein SessionToken vorhanden bzw. nicht eingeloggt ist wird man auf die LoginSeite weitergeleitet,
 *  * Auf der LoginSeite kann man sich entweder einloggen oder zur RegistrierenSeite wechseln,
