@@ -56,6 +56,8 @@ ApeRepublic ermöglicht es Nutzern, Freunde innerhalb der Plattform hinzuzufüge
  ## F09: Account Register/Log In
 > [User-Story 1](https://github.com/SE-TINF22B2/G3-ApeRepublic/discussions/5),
 > [User-Story 2](https://github.com/SE-TINF22B2/G3-ApeRepublic/discussions/31)
+> [Login Use Case](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Use+cases#use-case-login)
+> [Register Use Case](https://github.com/SE-TINF22B2/G3-ApeRepublic/wiki/Use+cases#usecase-registrierung)
 
 ApeRepublic ermöglicht es Benutzern, ein persönliches Konto zu erstellen, um auf die gesamte Palette an Trading-Funktionen zugreifen zu können. Die Registrierung ist unkompliziert und erfordert lediglich grundlegende Informationen, während die Anmeldung den Zugang zum eigenen Profil und Portfolio ermöglicht. Dies gewährleistet, dass Nutzer die volle Kontrolle über ihre Simulationskonten haben und eine personalisierte Erfahrung genießen können.
 
