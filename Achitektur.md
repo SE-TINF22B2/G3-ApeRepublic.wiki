@@ -189,6 +189,23 @@ public class TradeActivity {
 
 ## Frontend
 
+frontend
+├── .angular
+├── node_modules  
+└── src
+    ├── app
+    │   ├── component1
+    │   │    ├── .html
+    │   │    ├── .scss
+    │   │    ├── .spec.ts
+    │   │    ├── .ts
+    │   └── component2
+    │        └── .html
+    │             ...
+    │             ...
+    ├── assets
+    ├── models
+    ├── services
 
 ## Server
 
