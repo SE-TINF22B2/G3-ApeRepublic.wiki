@@ -1,4 +1,4 @@
-* # Übersicht
+# Übersicht
 **Willkommen** zur Architekturübersicht unseres Trading Simulator-Projekts! In diesem GitHub-Wiki bieten wir einen detaillierten Einblick in die Technologien und Architekturentscheidungen, die hinter unserem Trading Simulator stehen. Das Projekt kombiniert Angular im **Frontend**, **TypeScript** als Programmiersprache, **Spring Boot** im Backend und **MySQL** als zuverlässige Datenbanklösung.
 
 
@@ -181,3 +181,46 @@ public class TradeActivity {
 
     @Column(nullable = false)
     private LocalDateTime timestamp;
+
+
+```
+
+# Codedokumentation
+
+## Frontend
+
+
+## Server
+
+#### Struktur
+```
+server
+├── gradle
+│   └── wrapper
+└── src
+    ├── main
+    │   ├── java
+    │   │   └── de
+    │   │       └── aperepublic
+    │   │           └── server
+    │   │               ├── config
+    │   │               ├── controller
+    │   │               ├── models
+    │   │               │   ├── requests
+    │   │               │   └── response
+    │   │               ├── repositories
+    │   │               └── services
+    │   └── resources
+    └── test
+        └── java
+            └── de
+                └── aperepublic
+                    └── server
+                        ├── controller
+                        ├── models
+                        └── services
+```
+
+#### 
+
+## Datenbank
