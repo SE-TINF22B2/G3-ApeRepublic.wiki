@@ -192,7 +192,7 @@ public class TradeActivity {
 
 ## Server
 
-#### Struktur
+Ordnerstruktur des Servers (Java Projekt)
 ```
 server
 ├── gradle
@@ -220,7 +220,13 @@ server
                         ├── models
                         └── services
 ```
+* **server/src/**:
+   * Der Ordner "main" enthält alle Klassen die den Server bilden.
+   * Der Ordner "test" enthält alle Testklassen die für den Server geschrieben wurden.
+Ausgeführt werden können diese Testklassen durch den Command "gradle test" (mit der Vorraussetzung das Gradle auf dem System installiert ist). 
 
-#### 
+* **server/src/main/java/de/aperepublic/server**:
+   * Der Ordner "config" enthält die Klasse "RestTemplateConfig.java". Sie wird verwendet 
+
 
 ## Datenbank
