@@ -99,31 +99,6 @@ https://miro.com/app/board/uXjVNNh9vPE=/
 
 
 
-
-## Use case Passwort vergessen 
-
-***
-
-### Beschreibung
-
-In diesem Usecase kann ein Benutzer seine Email eingeben, um ein neues Passwort zu erstellen.
-
-### Voraussetzung
-
-1-Der Benutzer hat bereits ein Account 
-
-2- Der Benutzer hat sein Passwort vergessen
-
-3- Der Benutzer soll sein Email eingeben, um ein neues Passwort erstellen zu können.
-
-
-### 2-UI Design
-
-![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/d32b6e4e-9402-4206-aa66-22932342ea1d)
-
-
-
-
 ## Use Case: Aktienkauf im Trading Simulator
 
 ### Beschreibung:
