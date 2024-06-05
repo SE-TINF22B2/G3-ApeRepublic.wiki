@@ -203,7 +203,6 @@ server
     │   │   └── de
     │   │       └── aperepublic
     │   │           └── server
-    │   │               ├── config
     │   │               ├── controller
     │   │               ├── models
     │   │               │   ├── requests
@@ -226,7 +225,8 @@ server
 Ausgeführt werden können diese Testklassen durch den Command "gradle test" (mit der Vorraussetzung das Gradle auf dem System installiert ist). 
 
 * **server/src/main/java/de/aperepublic/server**:
-   * Der Ordner "config" enthält die Klasse "RestTemplateConfig.java". Sie wird verwendet 
+   * Der Ordner "controller" enthält mehrere Klassen die Anfragen von Clients abfangen und so unterteilt sind um die funktionalen Anforderungen zu spiegeln
+   * Der Ordner "models" enthält alle Klassen um Entities der Datenbank abzudecken und des weiteren Klassen für das Handhaben von laufzeitrelevanten Funktionalitäten
 
 
 ## Datenbank
