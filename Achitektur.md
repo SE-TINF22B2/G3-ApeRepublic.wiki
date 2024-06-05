@@ -188,6 +188,8 @@ public class TradeActivity {
 # Codedokumentation
 
 ## Frontend
+
+Ordnerstruktur des FrontEnds (Angular Projekt)
 ```
 frontend
 ├── .angular
