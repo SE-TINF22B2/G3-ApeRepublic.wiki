@@ -188,9 +188,8 @@ public class TradeActivity {
 # Codedokumentation
 
 ## Frontend
-
-frontend
 ```
+frontend
 ├── .angular
 ├── node_modules  
 └── src
