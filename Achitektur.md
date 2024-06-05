@@ -205,7 +205,7 @@ frontend
     │             ...
     ├── assets
     ├── models
-    ├── services
+    └── services
 ```
 ## Server
 
