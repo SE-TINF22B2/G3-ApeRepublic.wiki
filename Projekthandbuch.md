@@ -41,7 +41,7 @@ Legende:
 * 5 SP    -> Umfangreiche Aufgaben, größere Codeänderungen, die Recherche benötigen
 * 8 SP    -> Sehr große Aufgaben, es soll überprüft werden, ob man die Aufgabe in kleinere zerbrechen könnte
 
-Es ist absichtlich so gemacht, dass die SP keine direkte Umwandlung in Arbeitsstunden haben. #NoTimeEstimation
+Dabei entspricht 1 Storypoint ungefähr 45 Minuten.
 
 # Frontend Guide
 
