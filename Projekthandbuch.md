@@ -65,6 +65,38 @@ Es ist absichtlich so gemacht, dass die SP keine direkte Umwandlung in Arbeitsst
 *  * Der LogOut-Knopf wird nur angezeigt, wenn man eingeloggt ist
 
 
+# Backend Guide
+
+### Namenskonvention
+Klassen des Servers werden immer kategorisiert in eine der folgenden Gruppen:
+* Controller
+* Services
+* Models
+* Repositories
+* Config
+
+Um den Zweck einer Klasse einfach erkenntlich zu machen, endet jede Klasse mit dem Namen seiner Gruppe.
+
+Bspw.: "UserAuthService"
+
+### Struktur
+Unterschiedliche Funktionalitäten werden strikt getrennt und nicht in einer Klasse gehandelt.
+
+Das abgreifen von Anfragen und das Verarbeiten dieser ist Beispiel für diese Implementierung.
+
+Um Webabfragen zu empfangen werden Controller verwendet. Sie sind die Schnittstelle nach außen und leiten die Anfrage an einen passenden Service weiter.
+
+Bspw.: "StockPriceController" & "StockPriceService"
+
+### Anfrage- & Antwortmanagement
+Anfragen werden entweder in sogenannten Requestklassen abgefangen oder über einzelne Emfangsparametern.
+
+Bspw.: "UserRegisterRequest"
+
+Antworten werden in einer Responseklasse modelliert, in ein JSON-Objekt umgewandelt und dann zurückgesendet.
+
+Bspw.: "APIResponse" (generische Klasse, die verwendet werden kann um unterschiedliche Antwortformate zu modellieren)
+
 
 # Glossar
 |Begriff     |Beschreibung                              |
