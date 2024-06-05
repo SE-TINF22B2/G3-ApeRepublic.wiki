@@ -202,7 +202,6 @@ frontend
     │   └── component2
     │        └── .html
     │             ...
-    │             ...
     ├── assets
     ├── models
     └── services
