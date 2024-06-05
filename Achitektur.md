@@ -190,6 +190,7 @@ public class TradeActivity {
 ## Frontend
 
 frontend
+```
 ├── .angular
 ├── node_modules  
 └── src
@@ -206,7 +207,7 @@ frontend
     ├── assets
     ├── models
     ├── services
-
+```
 ## Server
 
 Ordnerstruktur des Servers (Java Projekt)
