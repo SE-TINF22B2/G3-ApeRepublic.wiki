@@ -41,10 +41,9 @@ oder (muss im Team noch über Mockup besprechen)
 ### Sequenzdiagram:
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/31008ffb-2b61-4909-b571-4c55ad62c912)
+1.  Seite aufrufen: Der Benutzer navigiert zur Anmeldeseite.
 
-1. Seite aufrufen: Der Benutzer navigiert zur Anmeldeseite.
-
-2.Eingabe der Anmeldedaten: Der Benutzer gibt seinen Benutzernamen oder seine E-Mail-Adresse in ein entsprechendes Eingabefeld ein.
+2. Eingabe der Anmeldedaten: Der Benutzer gibt seinen Benutzernamen oder seine E-Mail-Adresse in ein entsprechendes Eingabefeld ein.
 Der Benutzer gibt sein Passwort in ein weiteres Eingabefeld ein.
 
 3. Überprüfung der Eingaben: Die Anwendung überprüft, ob der Benutzername oder die E-Mail-Adresse in der Datenbank existiert.
@@ -58,7 +57,7 @@ Wenn der Benutzername oder die E-Mail-Adresse nicht existieren, erhält der Benu
 Wenn das Passwort falsch ist, erhält der Benutzer eine entsprechende Fehlermeldung.
 Der Benutzer hat die Möglichkeit, die Anmeldedaten erneut einzugeben.
 
-6. Passwort vergessen:
+7. Passwort vergessen:
 
 Falls der Benutzer sein Passwort vergessen hat, kann er auf einen "Passwort vergessen"-Link klicken.
 Der Benutzer wird aufgefordert, seine E-Mail-Adresse einzugeben, um eine Anleitung zum Zurücksetzen des Passworts zu erhalten.
