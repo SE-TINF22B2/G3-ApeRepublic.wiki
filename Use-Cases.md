@@ -116,7 +116,7 @@ https://miro.com/app/board/uXjVNNh9vPE=/
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/71bf1ad7-e897-4929-bb02-d357ff2867fe)
 
-1. Seite aufrufen:Der Benutzer navigiert zur Anmeldeseite der Website oder Anwendung.
+1. Seite aufrufen:Der Benutzer navigiert zur Registerseite.
 
 2. Eingabe der Benutzerdaten: Der Benutzer gibt seinen gewünschten Benutzernamen in ein entsprechendes Eingabefeld ein.
 
