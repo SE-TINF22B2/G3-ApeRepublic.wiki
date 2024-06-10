@@ -12,13 +12,13 @@ Der folgende Use Case beschreibt den Prozess des LogIn in der Trading Simulator 
 **User:** Der Anwender, der die Trading Simulator Web-Anwendung verwendet.
 
 
-### Voraussetzung:
+### Vorbedingungen:
 
-1-Der Benutzer ist noch nicht angemeldet, aber er hat ein Account auf ApeRepublic
+- Der Benutzer ist noch nicht angemeldet, aber er hat ein Account auf ApeRepublic
 
-2-Der Benutzer meldet sich mit username und Password an 
+- Der Benutzer meldet sich mit username und Password an 
 
-3-Wenn Benutzer vergisst den Password, kann er ein neues erstellen
+- Wenn Benutzer vergisst den Password, kann er ein neues erstellen
 
 
 ### UI Design:
@@ -33,7 +33,7 @@ oder (muss im Team noch über Mockup besprechen)
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/ea38ec6a-0cfd-4f16-850f-003fee3fe6e0)
 
 
-### Flow of events  https://miro.com/app/board/uXjVNRngQFM=/
+### (Hauptablauf) Flow of events  https://miro.com/app/board/uXjVNRngQFM=/
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/ae84a7bb-b865-4407-bcad-4aedd31c997d)
 
@@ -68,20 +68,20 @@ Dieser Use Case ermöglicht es einem Benutzer, ein neues Konto zu erstellen.
 
 **User:** Der Anwender, der die Trading Simulator Web-Anwendung verwendet.
 
-### Voraussetzung:
+### Vorbedingungen:
 
-1. Der Benutzer hat keinen Account auf ApeRepublic.
+- Der Benutzer hat keinen Account auf ApeRepublic.
 
-2. Der Benutzer benötigt einen eindeutigen Name und Email, unter dem ApeRepublic erreichbar ist. Diese Name und Emali sollte noch nicht von jemand anderem registriert worden sein.
+- Der Benutzer benötigt einen eindeutigen Name und Email, unter dem ApeRepublic erreichbar ist. Diese Name und Emali sollte noch nicht von jemand anderem registriert worden sein.
 
-3. Der Benutzer benötigt ein gültiges Passwort, um die Sicherheit seines Kontos zu gewährleisten
+ Der Benutzer benötigt ein gültiges Passwort, um die Sicherheit seines Kontos zu gewährleisten
 
 ### UI Design:
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/db860742-3eac-494a-8068-31a8699dde05)
 
 
-### Flow of events: https://miro.com/app/board/uXjVNQdfK18=/
+### (Hauptablauf) Flow of events: https://miro.com/app/board/uXjVNQdfK18=/
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/a0d6d9d2-24c9-40e4-b99c-a3f2a6292404)
 
