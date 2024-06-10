@@ -38,13 +38,39 @@ oder (muss im Team noch über Mockup besprechen)
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/ae84a7bb-b865-4407-bcad-4aedd31c997d)
 
 
-
 ### Sequenzdiagram:
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/31008ffb-2b61-4909-b571-4c55ad62c912)
 
+1. Seite aufrufen: Der Benutzer navigiert zur Anmeldeseite.
+
+2.Eingabe der Anmeldedaten: Der Benutzer gibt seinen Benutzernamen oder seine E-Mail-Adresse in ein entsprechendes Eingabefeld ein.
+Der Benutzer gibt sein Passwort in ein weiteres Eingabefeld ein.
+
+3. Überprüfung der Eingaben: Die Anwendung überprüft, ob der Benutzername oder die E-Mail-Adresse in der Datenbank existiert.
+
+4. Validierung: Bei erfolgreicher Übereinstimmung wird der Benutzer zur Hauptseite weitergeleitet und erhält Zugriff auf seinen Account.
+Bei einer fehlgeschlagenen Übereinstimmung wird der Benutzer darauf hingewiesen, dass die Eingaben falsch sind und es wird ihm ermöglicht, die Eingaben zu korrigieren.
+
+5. Fehlermeldungen und Wiederholungen:
+
+Wenn der Benutzername oder die E-Mail-Adresse nicht existieren, erhält der Benutzer eine entsprechende Fehlermeldung.
+Wenn das Passwort falsch ist, erhält der Benutzer eine entsprechende Fehlermeldung.
+Der Benutzer hat die Möglichkeit, die Anmeldedaten erneut einzugeben.
+
+6. Passwort vergessen:
+
+Falls der Benutzer sein Passwort vergessen hat, kann er auf einen "Passwort vergessen"-Link klicken.
+Der Benutzer wird aufgefordert, seine E-Mail-Adresse einzugeben, um eine Anleitung zum Zurücksetzen des Passworts zu erhalten.
+Erfolgreiche Anmeldung:
+
+Nach erfolgreicher Anmeldung hat der Benutzer Zugriff auf seine persönlichen Daten und die Funktionen der Anwendung.
+Optional: Der Benutzer kann die Option wählen, angemeldet zu bleiben, damit er sich bei zukünftigen Besuchen nicht erneut anmelden muss.
+
 ### Alternative Ablauf:
 Falls der User sein Passwort vergisst, kann er an Passwort vergessen linken um neues Passwort zu erstellen. 
+
+
 
 ### Nachbedingung:
 
@@ -90,6 +116,25 @@ Dieser Use Case ermöglicht es einem Benutzer, ein neues Konto zu erstellen.
 https://miro.com/app/board/uXjVNNh9vPE=/
 
 ![image](https://github.com/SE-TINF22B2/G3-ApeRepublic/assets/90132658/71bf1ad7-e897-4929-bb02-d357ff2867fe)
+
+1. Seite aufrufen:Der Benutzer navigiert zur Anmeldeseite der Website oder Anwendung.
+
+2. Eingabe der Benutzerdaten: Der Benutzer gibt seinen gewünschten Benutzernamen in ein entsprechendes Eingabefeld ein.
+
+3. Überprüfung der Eingaben: Die Anwendung prüft, ob der Benutzername bereits vergeben ist.
+
+4. Falls die E-Mail-Adresse und der Benutzername gültig und verfügbar sind, sendet das System eine Bestätigungsmail an die angegebene E-Mail-Adresse.
+
+5. Nach der Bestätigung der E-Mail-Adresse wird der Benutzer aufgefordert, ein sicheres Passwort zu erstellen.
+
+6. Speicherung der Daten: Nach erfolgreicher Überprüfung und Bestätigung speichert das System die Benutzerdaten (Benutzername, E-Mail, Passwort) in der Datenbank.
+
+7. Abschluss der Anmeldung: Der Benutzer wird direkt zur Hauptseite weitergeleitet oder automatisch angemeldet.
+
+8. Fehlermeldungen und Wiederholungen:
+
+Falls eine Überprüfung fehlschlägt (z.B. Benutzername bereits vergeben, ungültige E-Mail-Adresse), wird der Benutzer darüber informiert und gebeten, die entsprechenden Eingaben zu korrigieren. Der Anmeldevorgang wird wiederholt, bis alle Eingaben korrekt sind.
+
 
 
 ### Nachbedingung:
