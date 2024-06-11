@@ -25,6 +25,16 @@ Unser Angular-Frontend ist modular aufgebaut und nutzt Angular-Komponenten, Modu
 - Bsp 2
 - Bsp 3
 
+[Beispiele für Komponenten in einem Trading-Simulator könnten sein:
+
+
+
+- Chart Component: 
+Zeigt Finanzdaten in Form von Diagrammen oder Grafiken an und ermöglicht es dem Benutzer, Trends und Muster zu analysieren.
+
+-Trade Form Component: 
+Stellt ein Formular dar, das es dem Benutzer ermöglicht, Trades auszuführen, indem er Handelsparameter wie Symbol, Menge und Preis eingibt.]
+
 #### Module
 
 - **Authentifizierung:** Enthält Funktionen zur Benutzeranmeldung und -Authentifizierung.
