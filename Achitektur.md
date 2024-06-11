@@ -32,7 +32,7 @@ Unser Angular-Frontend ist modular aufgebaut und nutzt Angular-Komponenten, Modu
 - Chart Component: 
 Zeigt Finanzdaten in Form von Diagrammen oder Grafiken an und ermöglicht es dem Benutzer, Trends und Muster zu analysieren.
 
--Trade Form Component: 
+- Trade Form Component: 
 Stellt ein Formular dar, das es dem Benutzer ermöglicht, Trades auszuführen, indem er Handelsparameter wie Symbol, Menge und Preis eingibt.]
 
 #### Module
