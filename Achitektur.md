@@ -40,6 +40,12 @@ Stellt ein Formular dar, das es dem Benutzer ermöglicht, Trades auszuführen, i
 - **Authentifizierung:** Enthält Funktionen zur Benutzeranmeldung und -Authentifizierung.
 - Bsp 2
 
+[Einige Beispiele für Module in einem Trading-Simulator könnten sein:
+
+- Core Module: Enthält allgemeine Services, wie z.B. einen API-Dienst zur Kommunikation mit dem Backend, der von der gesamten Anwendung genutzt wird.
+
+- Trade Module: Enthält Komponenten und Services, die speziell für die Handelsfunktionalität der Anwendung benötigt werden, wie z.B. die Trade-Form-Komponente und den Trade-Service.]
+
 #### Services
 
 - **Datenabrufservice:** Kommuniziert mit dem Backend, um relevante Daten abzurufen und an die entsprechenden Komponenten weiterzuleiten.
