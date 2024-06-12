@@ -9,7 +9,7 @@ Dieses Dokument enthält wichtige Informationen zur Organisation und Durchführu
 |Matej      |API, Backend|
 |Simon      |Frontend|
 
-Weitere Rollen: //TODO genauer definieren
+Weitere Rollen: 
 * Dokumentationsbeauftragter: Matej
 * Zeitkoordinator: Anisa
 * Scrum Master: Marc
@@ -42,6 +42,9 @@ Legende:
 * 8 SP    -> Sehr große Aufgaben, es soll überprüft werden, ob man die Aufgabe in kleinere zerbrechen könnte
 
 Dabei entspricht 1 Storypoint ungefähr 45 Minuten.
+
+# Planung der Entwicklungsphase - Gantt Diagramm
+![](https://private-user-images.githubusercontent.com/147487525/338899520-90e86aca-48ec-4f83-8aa5-f34ce13d6e04.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTgxODM0NDAsIm5iZiI6MTcxODE4MzE0MCwicGF0aCI6Ii8xNDc0ODc1MjUvMzM4ODk5NTIwLTkwZTg2YWNhLTQ4ZWMtNGY4My04YWE1LWYzNGNlMTNkNmUwNC5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNjEyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDYxMlQwOTA1NDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kZjc1NDJlMTQwMzcwMzg0ODQzMDY5Yzc3NjM2MGI3OGZlNDdjNTNhNWEzNDBlYTU4NDU0YzkwMzQzZGU0MDE4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.cGcatECjKwcjSQDDMtDWOPgeszvj2MvcTZsJVYEI14g)
 
 # Frontend Guide
 
