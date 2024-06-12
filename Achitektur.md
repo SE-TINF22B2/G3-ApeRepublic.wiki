@@ -256,11 +256,15 @@ server
 * **server/src/**:
    * Der Ordner "main" enthält alle Klassen die den Server bilden.
    * Der Ordner "test" enthält alle Testklassen die für den Server geschrieben wurden.
-Ausgeführt werden können diese Testklassen durch den Command "gradle test" (mit der Vorraussetzung das Gradle auf dem System installiert ist). 
+Ausgeführt werden können diese Testklassen durch den Command "gradle test" (mit der Vorraussetzung das Gradle auf dem System installiert ist).
+
+* **server/src/main/java/de/aperepublic/server/ServerApplication.java**: Ist die Hauptklasse mit der der Server gestartet werden kann (Datenbank nicht mit eingeschlossen).
 
 * **server/src/main/java/de/aperepublic/server**:
-   * Der Ordner "controller" enthält mehrere Klassen die Anfragen von Clients abfangen und so unterteilt sind um die funktionalen Anforderungen zu spiegeln
-   * Der Ordner "models" enthält alle Klassen um Entities der Datenbank abzudecken und des weiteren Klassen für das Handhaben von laufzeitrelevanten Funktionalitäten
+   * Unter "controller" sind mehrere Klassen die Anfragen von Clients abfangen enthalten und so unterteilt sind um die funktionalen Anforderungen zu spiegeln
+   * Unter "models" sind alle Klassen um Entities der Datenbank abzudecken enthalten und des weiteren Klassen für das Handhaben von laufzeitrelevanten Funktionalitäten
+   * Unter "repositories" sind alle Klassen enthalten, die wichtig sind für das Lesen und Schreiben von Datenbanktabellen. Jede Tabelle in der Datenbank wird repräsentiert durch eine dieser Klassen.
+   * 
 
 
 ## Datenbank
