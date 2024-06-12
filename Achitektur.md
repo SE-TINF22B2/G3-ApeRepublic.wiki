@@ -20,28 +20,13 @@ Unsere Trading Simulator-Anwendung setzt auf Angular, ein modernes Frontend-Fram
 Unser Angular-Frontend ist modular aufgebaut und nutzt Angular-Komponenten, Module und Services, um die verschiedenen Funktionen der Trading Simulator-Anwendung zu realisieren. Hier geben wir Ihnen einen Einblick in die Architektur und Struktur unseres Angular-Clients.
 
 #### Komponenten
-
-- Bsp 1
-- Bsp 2
-- Bsp 3
-
-[Beispiele für Komponenten in einem Trading-Simulator könnten sein:
-
-
-
 - Chart Component: 
 Zeigt Finanzdaten in Form von Diagrammen oder Grafiken an und ermöglicht es dem Benutzer, Trends und Muster zu analysieren.
 
 - Trade Form Component: 
-Stellt ein Formular dar, das es dem Benutzer ermöglicht, Trades auszuführen, indem er Handelsparameter wie Symbol, Menge und Preis eingibt.]
+Stellt ein Formular dar, das es dem Benutzer ermöglicht, Trades auszuführen, indem er Handelsparameter wie Symbol, Menge und Preis eingibt.
 
 #### Module
-
-- **Authentifizierung:** Enthält Funktionen zur Benutzeranmeldung und -Authentifizierung.
-- Bsp 2
-
-[Einige Beispiele für Module in einem Trading-Simulator könnten sein:
-
 - Core Module: Enthält allgemeine Services, wie z.B. einen API-Dienst zur Kommunikation mit dem Backend, der von der gesamten Anwendung genutzt wird.
 
 - Trade Module: Enthält Komponenten und Services, die speziell für die Handelsfunktionalität der Anwendung benötigt werden, wie z.B. die Trade-Form-Komponente und den Trade-Service.]
@@ -49,7 +34,7 @@ Stellt ein Formular dar, das es dem Benutzer ermöglicht, Trades auszuführen, i
 #### Services
 
 - **Datenabrufservice:** Kommuniziert mit dem Backend, um relevante Daten abzurufen und an die entsprechenden Komponenten weiterzuleiten.
-- **Benachrichtigungsservice:** Zuständig für die Anzeige von Benachrichtigungen, Errors und Warnungen für den Benutzer.
+- **FinnhubPriceService:** Beliefert uns mit aktuellen Preisen der jeweiligen Aktie
 
 <br>
 
