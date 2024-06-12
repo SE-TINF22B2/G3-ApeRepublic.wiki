@@ -96,9 +96,3 @@ Bspw.: "UserRegisterRequest"
 Antworten werden in einer Responseklasse modelliert, in ein JSON-Objekt umgewandelt und dann zurückgesendet.
 
 Bspw.: "APIResponse" (generische Klasse, die verwendet werden kann um unterschiedliche Antwortformate zu modellieren)
-
-
-# Glossar
-|Begriff     |Beschreibung                              |
-|------------|------------------------------------------|
-|User| Nutzer|
