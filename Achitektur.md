@@ -250,6 +250,3 @@ Ausgeführt werden können diese Testklassen durch den Command "gradle test" (mi
    * Unter "models" sind alle Klassen um Entities der Datenbank abzudecken enthalten und des weiteren Klassen für das Handhaben von laufzeitrelevanten Funktionalitäten
    * Unter "repositories" sind alle Klassen enthalten, die wichtig sind für das Lesen und Schreiben von Datenbanktabellen. Jede Tabelle in der Datenbank wird repräsentiert durch eine dieser Klassen.
    * 
-
-
-## Datenbank
